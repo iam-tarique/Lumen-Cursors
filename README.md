@@ -116,7 +116,7 @@ Lumen-Cursors/
 
 ## Uninstall
 
-### 🐧 Linux & Omarchy
+### 🐧 Linux 
 
 Run the uninstall script:
 ```bash
