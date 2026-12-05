@@ -116,7 +116,7 @@ Lumen-Cursors/
 
 ## Uninstall
 
-### 🐧 Linux 
+### 🐧 Linux (Wayland / X11)
 
 Run the uninstall script:
 ```bash
